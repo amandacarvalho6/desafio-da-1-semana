@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida na Água</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Vida na Água</h1>
+        <p>O oceano cobre 71% da Terra, abrigando um mundo subaquático repleto de vida e mistérios.</p>
+    </header>
+
+    <section class="intro">
+        <h2>O Oceano: A Grande Massa de Água</h2>
+        <p>O oceano é responsável por 97% da água da Terra, sendo composto principalmente por água salgada. Ele cobre mais de 70% da superfície do nosso planeta e é a maior fonte de oxigênio do planeta, graças à ação de fitoplânctons que fazem fotossíntese. Além disso, desempenha um papel essencial na regulação do clima global, absorvendo calor e transferindo-o por meio das correntes oceânicas.</p>
+        <p>Em um único oceano, encontramos vastas extensões de água, variando de áreas tropicais quentes a zonas subárticas frias, criando habitats para milhares de espécies marinhas adaptadas a diferentes condições ambientais. A fauna e flora marinhas desempenham funções ecológicas complexas, como o ciclo de nutrientes e o suporte a redes alimentares, que são fundamentais para o equilíbrio do planeta.</p>
+        <p>Além de sua importância climática, o oceano é o lar de uma grande diversidade de espécies marinhas, muitas das quais ainda não foram descobertas. A vastidão do oceano representa um dos maiores mistérios da ciência moderna, com mais de 80% de suas águas ainda inexploradas. Essa enorme diversidade é uma das razões pelas quais o oceano continua a fascinar biólogos e cientistas ao redor do mundo.</p>
+        
+        <div class="image-container">
+            <img src="./img/oceano 1.jfif" alt="Oceano 1" class="responsive-img">
+            <img src="./img/oceano 2.jfif" alt="Oceano 2" class="responsive-img">
+        </div>
+    </section>
+
+    <section class="ocean-life">
+        <h2>Maravilhas do Fundo do Oceano</h2>
+        <p>O fundo do oceano é um dos ambientes mais misteriosos e inexplorados do planeta. Aqui, criaturas estranhas e fascinantes habitam as profundezas, onde as condições são extremas: falta de luz, temperaturas abaixo de zero e altíssimas pressões. No entanto, essas condições não impedem a vida. Pelo contrário, muitas espécies se adaptaram a esses ambientes inóspitos, desenvolvendo características únicas, como bioluminescência, para se comunicarem ou caçar presas.</p>
+        <p>Entre as criaturas que habitam esse ambiente, algumas têm características surpreendentes, como a bioluminescência, que é a capacidade de produzir luz própria. Isso ocorre devido à presença de uma substância química chamada luciferina, que, ao reagir com o oxigênio, gera luz. Esse fenômeno permite que organismos marinhos, como o peixe-lanterna, se camuflem, atraiam presas ou se defendam de predadores.</p>
+        <p>Além disso, criaturas como os dragões-do-mar possuem características adaptativas notáveis, como tentáculos longos e órgãos especializados que os ajudam a sobreviver no ambiente hostil do fundo do mar. Essas criaturas, muitas vezes com formas bizarras, fazem parte de uma fauna que não pode ser observada facilmente, sendo acessível apenas a cientistas especializados que exploram essas regiões com tecnologias de ponta.</p>
+
+        <div class="image-container">
+            <img src="./img/peixe lanterna 1.jfif" alt="Peixe Lanterna" class="responsive-img">
+            <img src="./img/dragões do mar.jfif" alt="Dragões do mar" class="responsive-img">
+        </div>
+    </section>
+
+    <section class="biodiversity">
+        <h2>Biodiversidade Marinha: Benefícios e Desafios</h2>
+        <p>A biodiversidade marinha desempenha um papel vital na saúde do nosso planeta. Os oceanos são uma rica fonte de alimentos, desde peixes e frutos do mar até alga e corais, que são fontes de medicamentos e produtos utilizados em cosméticos e outros setores. Além disso, os ecossistemas marinhos, como os recifes de corais, ajudam a proteger as costas de tempestades e ondas, oferecendo uma barreira natural contra desastres ambientais.</p>
+        <p>Entre os benefícios da biodiversidade marinha está a descoberta de novos compostos naturais que têm o potencial de revolucionar a medicina. Pesquisas recentes mostram que substâncias extraídas de organismos marinhos têm sido usadas para tratar doenças como câncer, artrite e doenças cardiovasculares. Os corais, por exemplo, são fontes de compostos com propriedades anti-inflamatórias e analgésicas.</p>
+        <p>Entretanto, essa biodiversidade enfrenta sérios desafios. A poluição marinha, principalmente com plásticos, tem causado danos irreversíveis aos ecossistemas marinhos. As mudanças climáticas estão alterando a temperatura e a acidez dos oceanos, afetando a reprodução de muitas espécies e destruindo habitats essenciais, como os recifes de corais. Além disso, a pesca excessiva está colocando em risco muitas espécies, o que pode levar à destruição de ecossistemas inteiros, afetando a segurança alimentar de muitas populações que dependem do mar para sua subsistência.</p>
+
+        <div class="image-container">
+            <img src="./img/png 1.jfif" alt="Biodiversidade Marinha" class="responsive-img">
+            <img src="./img/png 2.jfif" alt="Biodiversidade Marinha" class="responsive-img">
+        </div>
+    </section>
+
+    <section class="ecosystem">
+        <h2>Ecossistemas Marinhos: Onde Tudo Acontece</h2>
+        <p>Os ecossistemas marinhos são essenciais para a vida na Terra, pois regulam o clima, fornecem alimentos e recursos e ainda sustentam uma imensa biodiversidade. Entre os ecossistemas mais importantes, temos os recifes de corais, que abrigam mais da metade das espécies marinhas do mundo, embora ocupem menos de 0,1% do fundo do oceano. Os recifes de corais são verdadeiros hotspots de biodiversidade e desempenham um papel crucial na manutenção da saúde dos oceanos.</p>
+        <p>Os manguezais, que ocorrem nas zonas costeiras tropicais, são outro ecossistema vital, pois servem de berçário para muitas espécies marinhas, além de protegerem as áreas costeiras contra a erosão e as tempestades. Esses ecossistemas, além de contribuírem para a biodiversidade, também têm um papel importante no sequestro de carbono, ajudando a mitigar os efeitos das mudanças climáticas.</p>
+        <p>Outros ecossistemas importantes incluem os prados marinhos, que são vastas áreas submersas de plantas aquáticas que fornecem alimentos e habitats para várias espécies, e as florestas de algas, que ajudam a sustentar a vida marinha ao gerar oxigênio e fornecer abrigo e alimentos para diversas espécies marinhas. A proteção desses ecossistemas é fundamental para a preservação dos oceanos e para garantir que as futuras gerações possam continuar a usufruir dos recursos marinhos.</p>
+
+        <div class="image-container">
+            <img src="./img/manguezal.jfif" alt="Manguezal" class="responsive-img">
+            <img src="./img/recifes de corais.jfif" alt="Recifes de Corais" class="responsive-img">
+        </div>
+    </section>
+
+    <section class="pollution">
+        <h2>Poluição nos Mares: Uma Ameaça Global</h2>
+        <p>Os oceanos do mundo estão enfrentando uma crise de poluição crescente. O lixo plástico é um dos maiores responsáveis pela degradação dos ecossistemas marinhos, afetando a vida marinha e os ecossistemas que dependem do oceano. Estima-se que milhões de toneladas de plástico são despejadas nos oceanos a cada ano, prejudicando não apenas os animais marinhos, mas também os seres humanos que consomem produtos do mar contaminados.</p>
+    
+        <p>Além do plástico, a poluição também inclui o despejo de resíduos químicos, petróleo e esgoto, que causam a morte de espécies, danificam os recifes de corais e afetam a qualidade da água. Muitas espécies marinhas confundem o lixo com alimento, o que pode resultar em ingestão de plásticos e outros materiais prejudiciais, levando à morte ou sofrimento dos animais.</p>
+        
+        <!-- Imagens de lixo no mar -->
+        <div class="image-container">
+            <img src="./img/lixo-mar.jpg" alt="Lixo no mar" class="responsive-img">
+            <img src="./img/plastico-no-oceano.jpg" alt="Plástico no oceano" class="responsive-img">
+        </div>
+        <section class="solution">
+            <h2>O que Podemos Fazer para Conscientizar e Solucionar Esse Problema</h2>
+            <p>Felizmente, existem várias maneiras de combater a poluição nos mares e proteger nossos oceanos. A conscientização é o primeiro passo para a mudança. Aqui estão algumas ações simples que podemos adotar no nosso cotidiano para ajudar a reduzir a poluição marinha:</p>
+            
+            <ul>
+                <li>Reduzir o consumo de plásticos descartáveis, preferindo produtos reutilizáveis e recicláveis.</li>
+                <li>Participar de campanhas de limpeza de praias e áreas costeiras, ajudando a remover o lixo que ameaça o ambiente marinho.</li>
+                <li>Educar outras pessoas sobre os impactos da poluição nos mares e a importância da preservação ambiental.</li>
+                <li>Promover a redução do uso de produtos químicos e resíduos tóxicos que podem ser despejados em corpos d'água.</li>
+                <li>Apoiar organizações e políticas que buscam proteger os oceanos e seus ecossistemas.</li>
+            </ul>
+            
+            <p>Por meio dessas ações e da conscientização coletiva, podemos ajudar a preservar os oceanos para as futuras gerações e garantir um ambiente marinho saudável.</p>
+
+        <div class="image-container">
+            <img src="./img/lixo-mar.jpg
